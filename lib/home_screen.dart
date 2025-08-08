@@ -5,7 +5,7 @@ class HomeScreen extends StatelessWidget {
   final VoidCallback toggleTheme;
 
   // Constructor to accept the toggleTheme function
-  HomeScreen({required this.toggleTheme});
+  const HomeScreen({super.key, required this.toggleTheme});
 
   @override
   Widget build(BuildContext context) {

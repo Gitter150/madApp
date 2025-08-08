@@ -17,8 +17,8 @@ class MyApp extends StatelessWidget {
             onPressed: () {
               print("How to make this function change the theme of this homepage??");
             },
-            child: Icon(Icons.dark_mode),
             backgroundColor: const Color.fromARGB(255, 56, 55, 55),
+            child: Icon(Icons.dark_mode),
           )
         ),
       );

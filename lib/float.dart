@@ -5,6 +5,8 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -20,8 +22,8 @@ class MyApp extends StatelessWidget {
             // Action to perform when the button is pressed
             print('Button Pressed!');
           },
-          child: Icon(Icons.add),
           backgroundColor: Colors.blue,
+          child: Icon(Icons.add),
         ),
       ),
     );

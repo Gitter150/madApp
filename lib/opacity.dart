@@ -5,6 +5,8 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -14,6 +16,8 @@ class MyApp extends StatelessWidget {
 }
 
 class FadeAnimationExample extends StatefulWidget {
+  const FadeAnimationExample({super.key});
+
   @override
   _FadeAnimationExampleState createState() => _FadeAnimationExampleState();
 }

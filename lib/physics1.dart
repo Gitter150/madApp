@@ -6,6 +6,8 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -38,6 +40,8 @@ class Ball {
 }
 
 class PhysicsPlayground extends StatefulWidget {
+  const PhysicsPlayground({super.key});
+
   @override
   _PhysicsPlaygroundState createState() => _PhysicsPlaygroundState();
 }
@@ -198,26 +202,26 @@ class _PhysicsPlaygroundState extends State<PhysicsPlayground>
         children: [
           FloatingActionButton(
             onPressed: _addRandomBall,
-            child: Icon(Icons.add),
             heroTag: "add",
             backgroundColor: Colors.blue,
             mini: true,
+            child: Icon(Icons.add),
           ),
           SizedBox(height: 10),
           FloatingActionButton(
             onPressed: _toggleGravity,
-            child: Icon(isGravityEnabled ? Icons.arrow_downward : Icons.pause),
             heroTag: "gravity",
             backgroundColor: isGravityEnabled ? Colors.red : Colors.grey,
             mini: true,
+            child: Icon(isGravityEnabled ? Icons.arrow_downward : Icons.pause),
           ),
           SizedBox(height: 10),
           FloatingActionButton(
             onPressed: _clearBalls,
-            child: Icon(Icons.clear),
             heroTag: "clear",
             backgroundColor: Colors.orange,
             mini: true,
+            child: Icon(Icons.clear),
           ),
         ],
       ),
